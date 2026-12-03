@@ -59,10 +59,10 @@ Não é necessário instalar dependências ou executar um servidor.
 
 > **Importante:** substituam os campos abaixo pelos nomes completos e números/identificações de todos os integrantes antes da entrega.
 
-1. Nome completo — número/identificação:
-2. Nome completo — número/identificação:
-3. Nome completo — número/identificação:
-4. Nome completo — número/identificação:
+1. Camila canal — 1:
+2. Eduarda Klippel — 2:
+3. Lara e murilo — 3:
+4. Gabriel junio— 5:
 5. Nome completo — número/identificação:
 
 ## Links de entrega
