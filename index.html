@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Converteê: conversor de unidades simples, colorido e responsivo.">
+  <title>Converteê | Conversor de Unidades</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="#" aria-label="Converteê - início">
+      <span class="brand-icon" aria-hidden="true">↔</span>
+      <span>converte<span class="brand-accent">ê</span></span>
+    </a>
+    <p>Conversões sem complicação!</p>
+  </header>
+
+  <main class="page-content">
+    <section class="intro" aria-labelledby="page-title">
+      <span class="eyebrow">FERRAMENTA GRATUITA</span>
+      <h1 id="page-title">Pequenas conversões,<br><span>grandes descobertas!</span></h1>
+      <p>Escolha uma categoria, informe um valor e deixe a matemática com a gente.</p>
+    </section>
+
+    <section class="converter-card" aria-label="Conversor de unidades">
+      <div class="category-tabs" role="group" aria-label="Categoria de conversão">
+        <button class="category-button active" type="button" data-category="temperature" aria-pressed="true">
+          <span aria-hidden="true">🌡️</span> Temperatura
+        </button>
+        <button class="category-button" type="button" data-category="length" aria-pressed="false">
+          <span aria-hidden="true">📏</span> Comprimento
+        </button>
+        <button class="category-button" type="button" data-category="mass" aria-pressed="false">
+          <span aria-hidden="true">⚖️</span> Massa
+        </button>
+      </div>
+
+      <form id="converter-form" novalidate>
+        <div class="fields-grid">
+          <div class="field-group">
+            <label for="from-value">Quero converter</label>
+            <input id="from-value" name="fromValue" type="number" step="any" inputmode="decimal"
+              placeholder="Digite um valor" value="25" required>
+            <label class="visually-hidden" for="from-unit">Unidade de origem</label>
+            <select id="from-unit" name="fromUnit" aria-label="Unidade de origem"></select>
+          </div>
+
+          <div class="swap-wrap">
+            <button id="swap-button" class="swap-button" type="button" aria-label="Inverter unidades" title="Inverter unidades">⇄</button>
+          </div>
+
+          <div class="field-group">
+            <label for="to-value">Resultado</label>
+            <output id="to-value" class="result-output" for="from-value from-unit to-unit" aria-live="polite">77</output>
+            <label class="visually-hidden" for="to-unit">Unidade de destino</label>
+            <select id="to-unit" name="toUnit" aria-label="Unidade de destino"></select>
+          </div>
+        </div>
+
+        <p id="feedback" class="feedback" role="status" aria-live="polite">25 °C equivalem a 77 °F.</p>
+        <button class="convert-button" type="submit">Converter agora <span aria-hidden="true">✨</span></button>
+      </form>
+
+      <div class="quick-tip">
+        <span aria-hidden="true">💡</span>
+        <p><strong>Dica:</strong> você também pode trocar as unidades usando o botão de setas.</p>
+      </div>
+    </section>
+
+    <section class="info-section" aria-labelledby="how-title">
+      <h2 id="how-title">Como funciona?</h2>
+      <div class="steps">
+        <article class="step-card">
+          <span class="step-number">01</span>
+          <h3>Escolha</h3>
+          <p>Selecione temperatura, comprimento ou massa.</p>
+        </article>
+        <article class="step-card">
+          <span class="step-number">02</span>
+          <h3>Informe</h3>
+          <p>Digite o valor e escolha as unidades desejadas.</p>
+        </article>
+        <article class="step-card">
+          <span class="step-number">03</span>
+          <h3>Descubra</h3>
+          <p>Veja o resultado atualizado automaticamente.</p>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>Feito com 💜 para aprender e compartilhar conhecimento.</p>
+    <p>Projeto acadêmico • HTML5, CSS3 e JavaScript</p>
+  </footer>
+</body>
+</html>
